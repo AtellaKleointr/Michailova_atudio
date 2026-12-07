@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg-color: #FAF3F5;
+  --primary-color: #8C425F;
+  --text-main: #2E2E2E;
+  --text-muted: #7A7A7A;
+  --white: #FFFFFF;
+  --shadow: 0px 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+  /* Глобальные отступы, как на макете */
+  padding: 40px; 
+}

@@ -1,0 +1,21 @@
+.card {
+  background: var(--white);
+  border-radius: 12px;
+  padding: 30px 40px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.03);
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.number {
+  color: var(--primary-color);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-main);
+}
