@@ -21,7 +21,6 @@ function App() {
         
           <Route path="books/:bookId/editor" element={<Placeholder title="Редактор книги" />} />
           
-          {/* Или добавьте "звездочку" для обработки всех неизвестных страниц (Страница 404) */}
           <Route path="*" element={<Placeholder title="404 - Страница не найдена" />} />
         </Route>
       </Routes>

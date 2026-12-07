@@ -3,7 +3,7 @@
   align-items: center;
   justify-content: space-between;
   background: var(--white);
-  padding: 20px 40px; /* Отступы внутри шапки */
+  padding: 20px 40px; 
   border-radius: 16px;
   box-shadow: var(--shadow);
   width: 100%;

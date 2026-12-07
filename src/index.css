@@ -20,6 +20,5 @@ body {
   background-color: var(--bg-color);
   color: var(--text-main);
   -webkit-font-smoothing: antialiased;
-  /* Глобальные отступы, как на макете */
   padding: 40px; 
 }
